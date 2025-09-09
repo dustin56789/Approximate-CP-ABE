@@ -6,6 +6,7 @@
 * Under the framework of [1], the system adopts the smaller matrix G from [2] to optimize execution time and storage space.
 
 [1]	P. Datta, I. Komargodski, B. Waters, "Decentralized multi-authority ABE for DNF’s from LWE," in Annual International Conference on the Theory and Applications of Cryptographic Techniques, pp. 177-209, 2021.
+
 [2] Y. Chen, N. Genise, P. Mukherjee, "Approximate trapdoors for lattices and smaller hash-and-sign signatures," in Advances in Cryptology-ASIACRYPT 2019, LNCS vol. 11923, Springer, pp. 3-32, 2019.
 
 # Manual
